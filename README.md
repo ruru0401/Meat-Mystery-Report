@@ -16,7 +16,7 @@ cat prepared_fasta/outlet_*.fasta > all_outlets_unaligned.fasta
 
 ### Step 2. Identify sequence groups
 
-# 2-1. Align the DNA sequences on BluePebble
+#### 2-1. Align the DNA sequences on BluePebble
 100 DNA sequences are aligned using Clustal Omega 1.2.4 for the downstream genetic distance calculation and PCoA.
 Use `scp` to upload `all_outlets_unaligned.fasta` and use `ssh` login BluePebble. 
 Then load  Clustal Omega and submit the alignment job. 
@@ -26,7 +26,7 @@ sbatch align_dna.sh
 ```
 Log out from BluePebble and download `all_outlets_aligned.fasta`. 
 
-# 2-2. Create PCoA plots colored by outlets or clustering
+#### 2-2. Create PCoA plots colored by outlets or clustering
 Run this part with `meat report.R` script
 
 ### step3_Select representative sequences
